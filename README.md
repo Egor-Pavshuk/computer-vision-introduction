@@ -22,7 +22,7 @@ poetry install
 Run the project
 
 ```bash
-poetry run python -m semantic-segmentation.main
+poetry run python -m semantic_segmentation.main
 ```
 
 ---

@@ -16,7 +16,9 @@ dependencies = [
 ]
 
 [tool.poetry]
-packages = [{include = "computer_vision_introduction", from = "src"}]
+packages = [
+    {include = "semantic-segmentation", from = "src"},
+]
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]

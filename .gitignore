@@ -1,9 +1,10 @@
 .vscode
-.venv/
+.venv
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .coverage
+.data/
 dist/
 build/

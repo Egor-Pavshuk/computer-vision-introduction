@@ -33,9 +33,23 @@ Run the instance mode:
 poetry run python -m semantic_segmentation.main --predict
 ```
 
+## WANDB Authentication
+
+To authenticate into Weights & Biases follow the next steps:
+- Generate API KEY
+- Place API KEY into .env file with **WANDB_API_KEY** name
+
+Place the .env file by folowing path:
+```text
+computer-vision-introduction/.env
+```
+
 ---
 ## Dataset
-https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
+
+```text
+https://www.tensorflow.org/datasets/catalog/oxford_iiit_pet
+```
 
 ---
 

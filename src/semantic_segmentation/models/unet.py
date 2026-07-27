@@ -2,7 +2,7 @@ import torch
 from .blocks import EncoderBlock, DecoderBlock, Conv2dBlock
 
 class UNet(torch.nn.Module):
-    def __init__(self, in_channels=3, num_classes=1):
+    def __init__(self, in_channels=3, num_classes=3):
         super().__init__()
 
         self.encoder1 = EncoderBlock(in_channels, 64)

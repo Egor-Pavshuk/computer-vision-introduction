@@ -1,3 +1,5 @@
+from ..models import ModelFactory
+
 class Predictor():
-    def __init__(self, model_path):
+    def __init__(self, model):
         pass

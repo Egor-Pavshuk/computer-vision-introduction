@@ -8,7 +8,7 @@ class ModelFactory():
         if mode == ModelMode.TRAIN:
             self.model = UNet(
                 in_channels=3,
-                num_classes=4,
+                num_classes=3,
             ).to(device)
         else:
             self.model = UNet().to(device)

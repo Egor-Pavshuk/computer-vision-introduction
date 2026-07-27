@@ -19,11 +19,23 @@ Install dependencies
 poetry install
 ```
 
-Run the project
+## Run the project
+
+Run the train mode:
 
 ```bash
-poetry run python main.py
+poetry run python -m semantic_segmentation.main --train
 ```
+
+Run the instance mode:
+
+```bash
+poetry run python -m semantic_segmentation.main --predict
+```
+
+---
+## Dataset
+https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 
 ---
 

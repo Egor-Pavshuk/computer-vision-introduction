@@ -1,1 +1,1 @@
-from .data_loader import create_data_loaders
+from .data_loader import DataLoader
